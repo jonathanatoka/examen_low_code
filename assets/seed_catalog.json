@@ -1,0 +1,1009 @@
+{
+  "catalog_name": "VulnScan seed catalog",
+  "signatures": [
+    {
+      "id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "software_name": "Acme Editor",
+      "vendor": "Acme Corp",
+      "platform": "windows",
+      "version": "1.0.0",
+      "package_id": "acme-editor",
+      "enabled": 1
+    },
+    {
+      "id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "software_name": "Acme Editor",
+      "vendor": "Acme Corp",
+      "platform": "windows",
+      "version": "2.0.0",
+      "package_id": "acme-editor",
+      "enabled": 1
+    },
+    {
+      "id": "e1ac8da3-b212-5237-ac00-eb7531b7a854",
+      "software_name": "FastZip",
+      "vendor": "FastSoft",
+      "platform": "windows",
+      "version": "3.2.1",
+      "package_id": "fastzip",
+      "enabled": 1
+    },
+    {
+      "id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "software_name": "PixelView",
+      "vendor": "PixelSoft",
+      "platform": "windows",
+      "version": "4.1.0",
+      "package_id": "pixelview",
+      "enabled": 1
+    },
+    {
+      "id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "software_name": "PixelView",
+      "vendor": "PixelSoft",
+      "platform": "windows",
+      "version": "4.3.0",
+      "package_id": "pixelview",
+      "enabled": 1
+    },
+    {
+      "id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "software_name": "NetChat",
+      "vendor": "NetCorp",
+      "platform": "windows",
+      "version": "1.8.2",
+      "package_id": "netchat",
+      "enabled": 1
+    },
+    {
+      "id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "software_name": "NetChat",
+      "vendor": "NetCorp",
+      "platform": "windows",
+      "version": "1.9.0",
+      "package_id": "netchat",
+      "enabled": 1
+    },
+    {
+      "id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "software_name": "SafeVault",
+      "vendor": "VaultWorks",
+      "platform": "windows",
+      "version": "2.0.0",
+      "package_id": "safevault",
+      "enabled": 1
+    },
+    {
+      "id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "software_name": "SafeVault",
+      "vendor": "VaultWorks",
+      "platform": "windows",
+      "version": "2.1.0",
+      "package_id": "safevault",
+      "enabled": 1
+    },
+    {
+      "id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "software_name": "MediaBox",
+      "vendor": "MediaCorp",
+      "platform": "windows",
+      "version": "7.0.0",
+      "package_id": "mediabox",
+      "enabled": 1
+    },
+    {
+      "id": "bdf53f85-424f-552e-b407-bb9f9a721718",
+      "software_name": "DocReader",
+      "vendor": "ReadSoft",
+      "platform": "windows",
+      "version": "3.0.0",
+      "package_id": "docreader",
+      "enabled": 1
+    },
+    {
+      "id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "software_name": "LegacyFTP",
+      "vendor": "OldNet",
+      "platform": "windows",
+      "version": "1.0.0",
+      "package_id": "legacyftp",
+      "enabled": 1
+    },
+    {
+      "id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "software_name": "CodeNote",
+      "vendor": "NoteLab",
+      "platform": "windows",
+      "version": "2.2.0",
+      "package_id": "codenote",
+      "enabled": 1
+    },
+    {
+      "id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "software_name": "PDFTools",
+      "vendor": "PaperWorks",
+      "platform": "windows",
+      "version": "6.1.0",
+      "package_id": "pdftools",
+      "enabled": 1
+    },
+    {
+      "id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "software_name": "PDFTools",
+      "vendor": "PaperWorks",
+      "platform": "windows",
+      "version": "6.2.0",
+      "package_id": "pdftools",
+      "enabled": 1
+    },
+    {
+      "id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "software_name": "Acme Editor",
+      "vendor": "Acme Corp",
+      "platform": "windows",
+      "version": "3.0.0",
+      "package_id": "acme-editor",
+      "enabled": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "97603e9f-8528-5a8a-b7af-7fd2e7c147c1",
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "relative_path": "acmeeditor.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "7ed5d139-59b9-551e-af76-19b01a34ca47",
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "relative_path": "config",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "7e62c429-a6cc-59ca-a95f-390e982a4048",
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "relative_path": "lib",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "1386ebf7-e0b1-5f31-bf8b-258fd684d533",
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "relative_path": "config/default.ini",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "5b03ce92-2bc2-5bf7-b26f-c61505f3ff45",
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "relative_path": "lib/core.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "28b3319d-aeed-5e6e-9cab-9fcfcfcd20fb",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "acmeeditor.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "47d65a42-ec4c-56f5-bd56-baf1d922d6aa",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "config",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "39558d8f-8e5c-526f-a34e-d4cf63501a31",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "lib",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "0cdd5dad-3a05-5f4d-a969-f6610997c16f",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "config/default.ini",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "3d77210b-3869-5cf5-9425-9a6b62592828",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "lib/core.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "10da2738-3d20-59dd-8874-90e8ea508861",
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "relative_path": "lib/security.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "014a33b2-0617-5f11-aa80-85c70c574f58",
+      "signature_id": "e1ac8da3-b212-5237-ac00-eb7531b7a854",
+      "relative_path": "fastzip.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "f95511b6-f559-50b3-8594-beaf64bc52b6",
+      "signature_id": "e1ac8da3-b212-5237-ac00-eb7531b7a854",
+      "relative_path": "resources",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "a148b1e2-81f9-5848-81f2-b08e108d7fc7",
+      "signature_id": "e1ac8da3-b212-5237-ac00-eb7531b7a854",
+      "relative_path": "resources/lang_en.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "7d87c629-9dc4-5dc7-8c2b-43a1184221e9",
+      "signature_id": "e1ac8da3-b212-5237-ac00-eb7531b7a854",
+      "relative_path": "resources/lang_fr.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "4a43431a-db8a-5ed0-9491-1321faa14f54",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "codecs",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "2b5b5dbd-4dd1-5b45-b527-c9e2364aa09e",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "locale",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "0c743c0d-4ea1-5b69-beb1-e29ad31fb729",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "pixelview.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "3e00120e-c554-5e8a-aeaf-26754929da9e",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "codecs/jpeg.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "8bf43961-d7c0-54c0-85f3-c4d8888c1588",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "codecs/png.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "871b6ff7-c2b4-5ce2-9c24-cbe073edc7bb",
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "relative_path": "locale/fr.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "024b9b66-59d8-5aff-b7e0-41f8d193bacd",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "codecs",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "5eb7fb84-f261-5d7e-8526-48502b43569a",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "locale",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "5780c2f8-868f-54d9-b493-acfe5b84b6fb",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "pixelview.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "36dc835b-d43f-5967-ad97-fc8650606ab2",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "security",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "a86ac415-e3c8-518b-a11a-0eb91654b807",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "codecs/jpeg.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "c6c5d26f-ad83-5487-8f62-b9b3eb7a7947",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "codecs/png.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "57c1ebff-84ef-512f-90ec-12a752f4925e",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "codecs/webp.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "21d0479a-db09-51c2-8c0a-36827885b981",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "locale/fr.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "5600ffce-3aa6-56f5-9904-b5a8ede4cb75",
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "relative_path": "security/patch_4_2.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "be6a4d5c-e4e7-54c3-9b38-215eb9aaef1a",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "net",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "ecba5a5f-7bbd-5dc2-840e-c839712781fa",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "netchat.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "6f72ade1-44fb-57b5-a3e1-9647f2cd2338",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "ui",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "c3fe3bb0-45c4-5a1a-bd09-7fbb5e920bc5",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "net/proto.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "e7ec0640-e7d9-5b6d-a211-88f545bfffd7",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "net/tls.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "4a3448cf-4140-57dd-acee-d974234bf92a",
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "relative_path": "ui/theme.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "e3b700de-ec5a-5fd0-a807-289142a44f5e",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "net",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "b790f19c-df7c-54e2-85f6-af66d073ef6d",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "netchat.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "1f923c72-6be1-593c-ab87-0fc4da321325",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "ui",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "eac1a688-5aaa-58ff-830a-df57f69c3957",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "net/proto.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "df98b4e3-ffc6-577d-a702-1d1b42b566e4",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "net/tls.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "88260808-590c-565a-9ae0-ee3b6e66e805",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "net/tls_fix.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "bc0ea240-69d3-5400-a1c2-32e7b50dfc84",
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "relative_path": "ui/theme.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "00fda1ca-2de2-5844-add4-2e22e73d0f8b",
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "relative_path": "crypto",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "4ddfe842-4d9d-5ffb-907c-8c9836a5c8d5",
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "relative_path": "data",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "bf8a742f-03e8-5fda-8265-e9ba9c42679b",
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "relative_path": "safevault.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "1709b9cc-1a0c-59bf-b307-44577fb751f2",
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "relative_path": "crypto/aes.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "d2ccecae-257e-5ff2-a838-6fddd10a58a5",
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "relative_path": "data/vault.schema",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "58c43a82-7ee4-5db9-aa4d-702e6b9d0fe4",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "crypto",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "cb8836ef-92cb-596d-9d8e-501b3b81d531",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "data",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "cea2edcd-f064-597d-944b-036f0034945c",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "safevault.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "853bc5e2-2614-5201-80f9-10acaedbc5d4",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "crypto/aes.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "aa4d434a-012a-59b5-a4b8-a8819659f474",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "crypto/argon2.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "cb23e5a9-ec08-555e-9c0a-ede92b684dfa",
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "relative_path": "data/vault.schema",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "b5ce6c68-e328-5924-8f0e-4614d58dce03",
+      "signature_id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "relative_path": "mediabox.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "02a92d8f-2821-57a9-8416-33cf7d1fe657",
+      "signature_id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "relative_path": "plugins",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "57cc4535-6b0e-5359-9bdb-8873bcbe2b26",
+      "signature_id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "relative_path": "plugins/audio.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "772b26d7-1c9b-50ed-af67-bbb9543a6a6c",
+      "signature_id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "relative_path": "plugins/video.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "e5b18014-1269-50f2-ab55-00751f4ea3e6",
+      "signature_id": "bdf53f85-424f-552e-b407-bb9f9a721718",
+      "relative_path": "docreader.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": "2e9bdcc09e815118a2dbe22d9d84ba022a7e5d52c7e7d53e2321d44f813a4bd7"
+    },
+    {
+      "id": "a8d6d3b0-0dbe-5c79-9aad-ed6affc74297",
+      "signature_id": "bdf53f85-424f-552e-b407-bb9f9a721718",
+      "relative_path": "render",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "230d9624-7951-5dae-9c59-8f2490b8d1ac",
+      "signature_id": "bdf53f85-424f-552e-b407-bb9f9a721718",
+      "relative_path": "render/epub.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "73b5c9e4-5226-5dd8-a4d4-978d73b694f6",
+      "signature_id": "bdf53f85-424f-552e-b407-bb9f9a721718",
+      "relative_path": "render/pdf.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "e55e20cd-0baf-57b6-b454-616c7c0c1457",
+      "signature_id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "relative_path": "ftp",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "94c97c47-d52f-5339-a0be-8fdab6d00c46",
+      "signature_id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "relative_path": "legacyftp.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "1e39a576-34dd-57a0-932b-b8f51f7a2719",
+      "signature_id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "relative_path": "readme.txt",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "af7489f5-c721-59d3-b897-700cd38e04ad",
+      "signature_id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "relative_path": "ftp/core.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "c44bc598-b6ae-5ac6-9837-021c65095792",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "codenote.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "dbf27a77-76e6-5ddb-9323-9e0352fe19c5",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "editor",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "1302dc07-f567-547a-97e2-a48696d77f05",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "plugins",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "deb5ecf8-5d05-53c2-af7a-bee5421d8208",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "editor/engine.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "ce8f2722-469d-5709-97b5-58668bef03db",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "editor/syntax.dat",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "5c7942e1-c9de-5058-834d-85b3333227ed",
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "relative_path": "plugins/git.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "2fd6baf2-ea70-5d3f-b593-2980c0947365",
+      "signature_id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "relative_path": "lib",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "813d86c9-56f3-57dc-aa62-fa96da89ce6b",
+      "signature_id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "relative_path": "pdftools.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "8f6aa34d-5d56-5ce5-97d9-4b7ad5fbcbad",
+      "signature_id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "relative_path": "lib/fonts.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "d8c9c739-9194-5ce6-99ce-6c48a3076415",
+      "signature_id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "relative_path": "lib/pdfcore.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "0d1ca862-113d-5fa3-bdf5-e8a3de8faad7",
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "relative_path": "lib",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "ca0e1be2-5510-5148-89fc-e76eb52900f8",
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "relative_path": "pdftools.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "39ccc201-eeb2-59a1-8fb8-c70372ef8fa0",
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "relative_path": "lib/fonts.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "13089698-d467-5f44-8552-984582abe39e",
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "relative_path": "lib/pdfcore.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "412e49cc-0417-5f41-8701-6ce51966517a",
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "relative_path": "lib/sandbox.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "a68d844a-73c5-5af9-bd71-c480bfaa33f3",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "acmeeditor.exe",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "509de033-cf43-58a3-a45f-9c475ccf8b1f",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "config",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "01b009fa-23ef-5ac5-b1e1-6e528647bc1e",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "lib",
+      "item_type": "directory",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "4a2ca27e-1880-5c49-b8bc-ceb376d84c91",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "config/default.ini",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "874f79aa-7c20-5572-a620-d93711e903d9",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "lib/core.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "64605235-b138-5a1c-a986-f12663c39b7b",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "lib/security.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    },
+    {
+      "id": "20506345-cbbe-51f6-9bcc-b7fd58a88d76",
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "relative_path": "lib/updater.dll",
+      "item_type": "file",
+      "required": 1,
+      "sha256": null
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "6fb0fa5a-1bd5-5b4d-88a1-6a7595a03288",
+      "cve_id": "TEST-2026-0001",
+      "title": "Dépassement de mémoire dans core.dll",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "critical",
+      "affected_versions": "[\"0..2\",\"safe:3.0.0..\"]",
+      "fixed_version": "3.0.0",
+      "official_url": "https://example.com/acme-editor/securite"
+    },
+    {
+      "id": "46a1f8d7-1e06-55c3-9bc1-26f9fe17a80a",
+      "cve_id": "TEST-2026-0002",
+      "title": "Exécution de code via image PNG piégée",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "high",
+      "affected_versions": ">=4.0 <4.2",
+      "fixed_version": "4.2.0",
+      "official_url": "https://example.com/pixelview/securite"
+    },
+    {
+      "id": "51c29b4f-e076-54be-bd93-97a8c6ca0ec7",
+      "cve_id": "TEST-2026-0003",
+      "title": "Chiffrement TLS désactivé dans NetChat",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "critical",
+      "affected_versions": "1.8.2, 1.8.3",
+      "fixed_version": "1.9.0",
+      "official_url": "https://example.com/netchat/securite"
+    },
+    {
+      "id": "d8ee2d03-1958-55c7-b430-ded6d43b1701",
+      "cve_id": "TEST-2026-0004",
+      "title": "Mot de passe maître exposé en mémoire",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "medium",
+      "affected_versions": "<2.1.0",
+      "fixed_version": "2.1.0",
+      "official_url": "https://example.com/safevault/securite"
+    },
+    {
+      "id": "098beb2b-5a8f-5768-9058-218dc3ce7b21",
+      "cve_id": "TEST-2026-0005",
+      "title": "Lecture de fichier hors dossier par un plugin",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "low",
+      "affected_versions": "<7.5",
+      "fixed_version": "7.5.0",
+      "official_url": "https://example.com/mediabox/securite"
+    },
+    {
+      "id": "6f9c2a59-84be-5422-a861-bbdcb5afda99",
+      "cve_id": "TEST-2026-0006",
+      "title": "Authentification FTP sans chiffrement (logiciel abandonné)",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "critical",
+      "affected_versions": "*",
+      "fixed_version": null,
+      "official_url": "https://example.com/legacyftp/securite"
+    },
+    {
+      "id": "c58af514-0b07-5bd3-b5e5-41f40deb109b",
+      "cve_id": "TEST-2026-0007",
+      "title": "Injection de commande dans le moteur d’édition",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "high",
+      "affected_versions": "<2.3.0",
+      "fixed_version": "2.3.0",
+      "official_url": "https://example.com/codenote/securite"
+    },
+    {
+      "id": "633b4c50-b9d6-56a4-806f-71ac486cc636",
+      "cve_id": "TEST-2026-0008",
+      "title": "Fuite de données par le module de coloration",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "medium",
+      "affected_versions": ">=2.0 <2.2.5",
+      "fixed_version": "2.2.5",
+      "official_url": "https://example.com/codenote/securite"
+    },
+    {
+      "id": "120c821f-d360-5e49-b062-299d0bbb0c77",
+      "cve_id": "TEST-2026-0009",
+      "title": "Dépassement de tampon dans pdfcore.dll",
+      "description": "Faille fictive pour la démonstration.",
+      "severity": "medium",
+      "affected_versions": "<6.2.0",
+      "fixed_version": "6.2.0",
+      "official_url": "https://example.com/pdftools/securite"
+    }
+  ],
+  "links": [
+    {
+      "signature_id": "44c512d2-1a6e-5ff3-9ee4-ec71063281c0",
+      "vulnerability_id": "6fb0fa5a-1bd5-5b4d-88a1-6a7595a03288"
+    },
+    {
+      "signature_id": "bfc64976-00f1-519a-b23b-767f885a0a18",
+      "vulnerability_id": "6fb0fa5a-1bd5-5b4d-88a1-6a7595a03288"
+    },
+    {
+      "signature_id": "13bb8825-eba0-5748-a886-cb8e82c2933e",
+      "vulnerability_id": "46a1f8d7-1e06-55c3-9bc1-26f9fe17a80a"
+    },
+    {
+      "signature_id": "99fcf615-65f2-583e-8373-716cba5150f3",
+      "vulnerability_id": "46a1f8d7-1e06-55c3-9bc1-26f9fe17a80a"
+    },
+    {
+      "signature_id": "5df009b3-1d2f-5657-90f3-61bbde2d235c",
+      "vulnerability_id": "51c29b4f-e076-54be-bd93-97a8c6ca0ec7"
+    },
+    {
+      "signature_id": "77efd4e1-baeb-5623-9cd3-73150c1a4522",
+      "vulnerability_id": "51c29b4f-e076-54be-bd93-97a8c6ca0ec7"
+    },
+    {
+      "signature_id": "b43a9154-8ee3-562a-86a5-42554ce5c310",
+      "vulnerability_id": "d8ee2d03-1958-55c7-b430-ded6d43b1701"
+    },
+    {
+      "signature_id": "fb39b431-7a4a-552f-be46-ff9267ee8cc4",
+      "vulnerability_id": "d8ee2d03-1958-55c7-b430-ded6d43b1701"
+    },
+    {
+      "signature_id": "41d7ddb6-2bbe-5e76-87d2-5b6a9be1997a",
+      "vulnerability_id": "098beb2b-5a8f-5768-9058-218dc3ce7b21"
+    },
+    {
+      "signature_id": "15aeb8f5-4143-507a-815b-11a33248cd6d",
+      "vulnerability_id": "6f9c2a59-84be-5422-a861-bbdcb5afda99"
+    },
+    {
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "vulnerability_id": "c58af514-0b07-5bd3-b5e5-41f40deb109b"
+    },
+    {
+      "signature_id": "837dc3df-81e7-52e2-b1a9-b8cd57856a15",
+      "vulnerability_id": "633b4c50-b9d6-56a4-806f-71ac486cc636"
+    },
+    {
+      "signature_id": "60132e75-8e9f-5ebe-b1f0-81caec16a119",
+      "vulnerability_id": "120c821f-d360-5e49-b062-299d0bbb0c77"
+    },
+    {
+      "signature_id": "cae6143a-2229-5a09-b4d6-5b6ce4756026",
+      "vulnerability_id": "120c821f-d360-5e49-b062-299d0bbb0c77"
+    },
+    {
+      "signature_id": "c7ae1922-1236-5319-9c7b-9d25289dd44e",
+      "vulnerability_id": "6fb0fa5a-1bd5-5b4d-88a1-6a7595a03288"
+    }
+  ]
+}

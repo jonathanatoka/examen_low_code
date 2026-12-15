@@ -1,0 +1,31 @@
+name: vulnscan_desktop
+description: Application desktop de detection de vulnerabilites logicielles par signatures.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  sqflite_common_ffi: ^2.4.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  file_picker: ^10.3.7
+  supabase_flutter: ^2.12.0
+  flutter_dotenv: ^6.0.0
+  url_launcher: ^6.3.2
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/seed_catalog.json

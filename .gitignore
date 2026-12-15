@@ -1,0 +1,23 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.idea/
+.vscode/
+.env
+*.iml
+
+# Base de donnees SQLite locale
+vulnscan.db
+vulnscan.db-journal
+vulnscan.db-wal
+vulnscan.db-shm
+.env.*
+!.env.example
+*.zip
+*.pdf
+.claude/
+CHANGEMENTS.md
